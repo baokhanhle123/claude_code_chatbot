@@ -1,0 +1,6 @@
+# Common files to ignore
+.DS_Store
+.vscode/
+.idea/
+*.log
+node_modules/
