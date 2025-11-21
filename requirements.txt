@@ -1,0 +1,15 @@
+# Core LangChain packages
+langchain>=0.1.0
+langchain-community>=0.0.13
+langchain-google-genai>=0.0.11
+
+# Search and retrieval tools
+duckduckgo-search>=4.0.0
+wikipedia>=1.4.0
+arxiv>=2.0.0
+
+# Google AI
+google-generativeai>=0.3.0
+
+# Additional dependencies
+python-dotenv>=1.0.0
